@@ -6,6 +6,8 @@
 
 function addX(id) {
     document.getElementById(id).innerHTML="X";
+    // need to find a way to extract square from id so a game data gameboard can be stored
+    // currently buttons are id'd game-x-y
 }
 
 function reset() {
